@@ -1,592 +1,298 @@
-
-/* =========================================
-   1. Global Settings
-========================================= */
-
-* {
-    box-sizing: border-box;
-    scroll-behavior: smooth;
-}
-
-:root {
-    --primary: #7952b3;
-    --primary-dark: #59368e;
-    --primary-light: #a98bdb;
-    --lavender: #e9ddff;
-    --lavender-light: #f6f1ff;
-    --text: #393044;
-    --text-light: #746783;
-    --white: #ffffff;
-    --shadow: 0 8px 25px rgba(91, 57, 145, 0.10);
-}
-
-body {
-    margin: 0;
-    padding: 0;
-    font-family: "Segoe UI", Arial, sans-serif;
-    background: linear-gradient(135deg, #f8f5ff, #eee6ff);
-    color: var(--text);
-    line-height: 1.8;
-    transition: background 0.3s ease, color 0.3s ease;
-}
-
-/* =========================================
-   2. Header
-========================================= */
-
-header {
-    width: 100%;
-    text-align: center;
-    background: linear-gradient(135deg, #65419d, #9872d3, #b18fe8);
-    color: white;
-    padding: 55px 20px;
-    box-shadow: 0 5px 20px rgba(80, 45, 130, 0.18);
-    position: relative;
-    overflow: hidden;
-}
-
-header::before {
-    content: "";
-    position: absolute;
-    width: 250px;
-    height: 250px;
-    border-radius: 50%;
-    background: rgba(255, 255, 255, 0.08);
-    top: -120px;
-    left: -70px;
-}
-
-header::after {
-    content: "";
-    position: absolute;
-    width: 200px;
-    height: 200px;
-    border-radius: 50%;
-    background: rgba(255, 255, 255, 0.08);
-    bottom: -120px;
-    right: -50px;
-}
-
-header h1 {
-    font-size: 42px;
-    font-weight: 800;
-    letter-spacing: 3px;
-    margin: 0 0 15px;
-    position: relative;
-    z-index: 1;
-}
-
-header p {
-    margin: 7px 0;
-    font-size: 16px;
-    position: relative;
-    z-index: 1;
-}
-
-/* =========================================
-   3. Headings and Paragraphs
-========================================= */
-
-h2 {
-    color: var(--primary-dark);
-    font-size: 25px;
-    margin-top: 0;
-    margin-bottom: 22px;
-    padding-bottom: 12px;
-    border-bottom: 2px solid var(--lavender);
-    position: relative;
-}
-
-h2::after {
-    content: "";
-    display: block;
-    width: 65px;
-    height: 4px;
-    background: linear-gradient(90deg, var(--primary), var(--primary-light));
-    border-radius: 10px;
-    position: absolute;
-    bottom: -2px;
-    left: 0;
-}
-
-h3 {
-    color: var(--primary);
-    margin-bottom: 10px;
-}
-
-p {
-    line-height: 1.9;
-}
-
-/* =========================================
-   4. Main Container
-========================================= */
-
-.container {
-    width: 90%;
-    max-width: 1100px;
-    margin: 45px auto;
-}
-
-/* =========================================
-   5. Content Cards
-========================================= */
-
-.box {
-    background: rgba(255, 255, 255, 0.95);
-    padding: 32px;
-    margin-bottom: 30px;
-    border-radius: 22px;
-    box-shadow: var(--shadow);
-    border: 1px solid rgba(190, 165, 230, 0.25);
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-
-.box:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 14px 32px rgba(91, 57, 145, 0.15);
-}
-
-/* =========================================
-   6. Section Decorations
-========================================= */
-
-#about {
-    border-top: 6px solid #7952b3;
-}
-
-#education {
-    border-top: 6px solid #8b68c2;
-}
-
-#hobby {
-    border-top: 6px solid #a17bd5;
-}
-
-#projects {
-    border-top: 6px solid #b18fe8;
-}
-
-#map {
-    border-top: 6px solid #c1a7ee;
-    text-align: center;
-}
-
-#idol {
-    border-top: 6px solid #9b75d0;
-}
-
-#contact {
-    border-top: 6px solid #7952b3;
-}
-
-/* =========================================
-   7. Profile Image
-========================================= */
-
-.profile-center {
-    text-align: center;
-}
-
-.profile-center img {
-    width: 220px;
-    height: 220px;
-    object-fit: cover;
-    border-radius: 50%;
-    border: 7px solid white;
-    outline: 4px solid #cbb5f0;
-    box-shadow: 0 8px 25px rgba(104, 66, 166, 0.22);
-    margin: 15px auto;
-}
-
-img {
-    max-width: 100%;
-    object-fit: cover;
-    border-radius: 18px;
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-
-img:hover {
-    transform: scale(1.04);
-    box-shadow: 0 8px 20px rgba(104, 66, 166, 0.2);
-}
-
-/* =========================================
-   8. Idol Description
-========================================= */
-
-.idol-description p {
-    text-align: justify;
-    line-height: 2;
-    margin-bottom: 18px;
-    color: #51465e;
-}
-
-/* =========================================
-   9. Navigation Menu
-========================================= */
-
-nav {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 8px;
-    text-align: center;
-    background: rgba(226, 211, 255, 0.95);
-    padding: 15px 12px;
-    position: sticky;
-    top: 0;
-    z-index: 100;
-    box-shadow: 0 4px 15px rgba(80, 50, 130, 0.10);
-    backdrop-filter: blur(12px);
-}
-
-nav a {
-    display: inline-block;
-    text-decoration: none;
-    color: #493b60;
-    padding: 10px 17px;
-    margin: 2px;
-    border-radius: 30px;
-    font-size: 15px;
-    font-weight: 600;
-    transition: all 0.3s ease;
-}
-
-nav a:hover {
-    background: linear-gradient(135deg, #6842a6, #9b75df);
-    color: white;
-    box-shadow: 0 5px 12px rgba(104, 66, 166, 0.2);
-    transform: translateY(-2px);
-}
-
-/* =========================================
-   10. JavaScript Control Buttons
-========================================= */
-
-.js-controls {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 12px;
-    padding: 18px 15px;
-}
-
-button {
-    font-family: inherit;
-    font-size: 14px;
-    font-weight: 600;
-    color: white;
-    background: linear-gradient(135deg, #7952b3, #9b75df);
-    border: none;
-    border-radius: 30px;
-    padding: 11px 22px;
-    cursor: pointer;
-    box-shadow: 0 4px 12px rgba(104, 66, 166, 0.18);
-    transition: all 0.3s ease;
-}
-
-button:hover {
-    background: linear-gradient(135deg, #59368e, #7952b3);
-    transform: translateY(-3px);
-    box-shadow: 0 7px 16px rgba(104, 66, 166, 0.25);
-}
-
-button:active {
-    transform: scale(0.97);
-}
-
-/* =========================================
-   11. Back To Top Button
-========================================= */
-
-#backToTop {
-    position: fixed;
-    right: 25px;
-    bottom: 25px;
-    z-index: 999;
-    width: 48px;
-    height: 48px;
-    padding: 0;
-    border-radius: 50%;
-    font-size: 22px;
-    background: linear-gradient(135deg, #7952b3, #a17bd5);
-    box-shadow: 0 5px 15px rgba(104, 66, 166, 0.3);
-}
-
-/* =========================================
-   12. Links
-========================================= */
-
-a {
-    color: var(--primary);
-    transition: color 0.3s ease;
-}
-
-a:hover {
-    color: var(--primary-dark);
-}
-
-/* =========================================
-   13. Table
-========================================= */
-
-table {
-    width: 100%;
-    border-collapse: collapse;
-    overflow: hidden;
-    border-radius: 14px;
-    background: white;
-    box-shadow: 0 4px 15px rgba(80, 50, 130, 0.07);
-}
-
-th,
-td {
-    border: 1px solid #e8def7;
-    padding: 15px;
-    text-align: center;
-}
-
-th {
-    background: linear-gradient(135deg, #6842a6, #9872d3);
-    color: white;
-    font-weight: 700;
-}
-
-tr:nth-child(even) {
-    background: #f8f4ff;
-}
-
-tr:hover {
-    background: #eee5ff;
-}
-
-/* =========================================
-   14. Google Maps
-========================================= */
-
-iframe {
-    width: 100%;
-    max-width: 750px;
-    min-height: 380px;
-    border: none;
-    border-radius: 18px;
-    box-shadow: 0 7px 20px rgba(80, 50, 130, 0.15);
-}
-
-/* =========================================
-   15. Footer
-========================================= */
-
-footer {
-    text-align: center;
-    background: linear-gradient(135deg, #59368e, #9872d3);
-    color: white;
-    padding: 35px 20px;
-    margin-top: 55px;
-    box-shadow: 0 -4px 15px rgba(80, 50, 130, 0.08);
-}
-
-footer p {
-    margin: 5px;
-}
-
-/* =========================================
-   16. Dark Mode
-========================================= */
-
-body.dark-mode {
-    background: linear-gradient(135deg, #171323, #241b35);
-    color: #eee7fa;
-}
-
-body.dark-mode header {
-    background: linear-gradient(135deg, #241832, #49336b);
-}
-
-body.dark-mode nav {
-    background: rgba(40, 30, 58, 0.96);
-}
-
-body.dark-mode nav a {
-    color: #e9ddff;
-}
-
-body.dark-mode nav a:hover {
-    background: linear-gradient(135deg, #7952b3, #a17bd5);
-    color: white;
-}
-
-body.dark-mode .box {
-    background: #2b223b;
-    border-color: #49365f;
-    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
-}
-
-body.dark-mode h2,
-body.dark-mode h3 {
-    color: #c9aaff;
-}
-
-body.dark-mode h2 {
-    border-bottom-color: #49365f;
-}
-
-body.dark-mode .idol-description p {
-    color: #ddd2ee;
-}
-
-body.dark-mode table {
-    background: #2b223b;
-    color: #eee7fa;
-}
-
-body.dark-mode td {
-    border-color: #49365f;
-}
-
-body.dark-mode tr:nth-child(even) {
-    background: #362a49;
-}
-
-body.dark-mode tr:hover {
-    background: #49365f;
-}
-
-body.dark-mode a {
-    color: #c9aaff;
-}
-
-body.dark-mode footer {
-    background: linear-gradient(135deg, #241832, #49336b);
-}
-
-/* =========================================
-   17. Responsive Design - Tablet
-========================================= */
-
-@media (max-width: 768px) {
-
-    header {
-        padding: 40px 15px;
-    }
-
-    header h1 {
-        font-size: 32px;
-    }
-
-    header p {
-        font-size: 14px;
-    }
-
-    .container {
-        width: 92%;
-        margin: 25px auto;
-    }
-
-    .box {
-        padding: 24px;
-        border-radius: 18px;
-    }
-
-    nav {
-        gap: 4px;
-        padding: 10px 5px;
-    }
-
-    nav a {
-        padding: 8px 12px;
-        font-size: 14px;
-        margin: 2px;
-    }
-
-    .profile-center img {
-        width: 190px;
-        height: 190px;
-    }
-
-    iframe {
-        min-height: 300px;
-    }
-
-    th,
-    td {
-        padding: 10px;
-    }
-}
-
-/* =========================================
-   18. Responsive Design - Mobile
-========================================= */
-
-@media (max-width: 480px) {
-
-    header {
-        padding: 32px 12px;
-    }
-
-    header h1 {
-        font-size: 25px;
-        letter-spacing: 2px;
-    }
-
-    header p {
-        font-size: 13px;
-    }
-
-    .container {
-        width: 94%;
-        margin: 20px auto;
-    }
-
-    .box {
-        padding: 18px;
-        margin-bottom: 20px;
-        border-radius: 16px;
-    }
-
-    h2 {
-        font-size: 21px;
-    }
-
-    nav a {
-        font-size: 12px;
-        padding: 7px 10px;
-    }
-
-    .profile-center img {
-        width: 160px;
-        height: 160px;
-    }
-
-    .js-controls {
-        gap: 8px;
-    }
-
-    button {
-        font-size: 12px;
-        padding: 9px 15px;
-    }
-
-    #backToTop {
-        width: 42px;
-        height: 42px;
-        right: 15px;
-        bottom: 15px;
-    }
-
-    table {
-        font-size: 12px;
-    }
-
-    th,
-    td {
-        padding: 7px;
-    }
-
-    iframe {
-        min-height: 250px;
-    }
-}
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="เว็บไซต์แนะนำประวัติส่วนตัวและผลงานของภูวดล คุณวันดี">
+    <title>My Portfolio - ภูวดล คุณวันดี</title>
+
+    <!-- เชื่อมต่อ Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- เชื่อมต่อ Google Fonts ภาษาไทยให้ดูทันสมัย -->
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- เชื่อมต่อไฟล์ CSS ของเรา -->
+    <link rel="stylesheet" href="myBootstrap.css">
+
+    <!-- ล็อกขนาดรูปภาพและจัดเลย์เอาต์ในหน้านี้โดยตรง (ป้องกันรูปใหญ่ล้นกรอบ) -->
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            font-family: 'Prompt', sans-serif;
+            background-color: #f0f2f5;
+            transition: background-color 0.3s, color 0.3s;
+        }
+        section {
+            scroll-margin-top: 85px;
+        }
+        .profile-img {
+            width: 200px !important;
+            height: 200px !important;
+            max-width: 100% !important;
+            object-fit: cover !important;
+            object-position: center top !important;
+            border-radius: 50% !important;
+            border: 5px solid #0d6efd;
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+            display: inline-block;
+        }
+        #backToTop {
+            position: fixed;
+            bottom: 25px;
+            right: 25px;
+            display: none;
+            z-index: 999;
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            font-size: 20px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+        }
+        /* Dark Mode */
+        body.dark-mode {
+            background-color: #121212 !important;
+            color: #f5f5f5 !important;
+        }
+        body.dark-mode .card {
+            background-color: #1e1e1e !important;
+            color: #f5f5f5 !important;
+            border-color: #333 !important;
+        }
+        body.dark-mode .alert-light {
+            background-color: #2a2a2a !important;
+            color: #f5f5f5 !important;
+            border-color: #444 !important;
+        }
+        body.dark-mode .list-group-item {
+            background-color: #252525 !important;
+            color: #f5f5f5 !important;
+            border-color: #333 !important;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ส่วนหัวเว็บไซต์ -->
+    <header class="bg-primary bg-gradient text-white text-center py-5 shadow">
+        <div class="container">
+            <h1 class="display-4 fw-bold mb-2">MY PORTFOLIO</h1>
+            <p class="lead mb-1">ภูวดล คุณวันดี | รหัสนักศึกษา : 673380473-1</p>
+            <p class="small opacity-75 mb-3">Lab01 - Create a Web Page | CP373231 - 2569 Web Mapping Application</p>
+            <span id="clock" class="badge bg-dark fs-6 px-3 py-2 rounded-pill shadow-sm">กำลังโหลดวันและเวลา...</span>
+        </div>
+    </header>
+
+    <!-- แถบเมนูนำทางด้านบน -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-info" href="#">SLICK PWD</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+                <ul class="navbar-nav gap-2">
+                    <li class="nav-item"><a class="nav-link" href="#about">เกี่ยวกับฉัน</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#education">การศึกษา</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#hobby">งานอดิเรก</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">ผลงาน</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#map">แผนที่</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#idol">ไอดอลของฉัน</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">ติดต่อ</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ปุ่มควบคุม JavaScript / jQuery -->
+    <div class="container text-center my-4">
+        <button id="greetingBtn" class="btn btn-success me-2 px-4 rounded-pill shadow-sm">👋 ทักทายเจ้าของเว็บไซต์</button>
+        <button id="darkModeBtn" class="btn btn-dark px-4 rounded-pill shadow-sm">🌙 Dark Mode</button>
+    </div>
+
+    <!-- ปุ่มกลับไปด้านบน -->
+    <button id="backToTop" class="btn btn-primary">↑</button>
+
+    <!-- เนื้อหาหลัก (จำกัดความกว้างสูงสุดให้อ่านง่ายบนจอใหญ่) -->
+    <main class="container my-4" style="max-width: 960px;">
+
+        <!-- ส่วนที่ 1 : เกี่ยวกับฉัน -->
+        <section class="card border-0 rounded-4 shadow-sm mb-4 p-4" id="about">
+            <h2 class="border-bottom pb-2 mb-4 text-primary fw-bold">เกี่ยวกับ ภูวดล คุณวันดี (About Me)</h2>
+            <div class="row align-items-center">
+                <div class="col-md-4 text-center mb-4 mb-md-0">
+                    <img src="11.jpg" alt="รูปภาพของภูวดล คุณวันดี" class="profile-img mb-3">
+                    <h4 class="fw-bold mb-1">ภูวดล คุณวันดี</h4>
+                    <span class="badge bg-primary-subtle text-primary border border-primary-subtle px-3 py-2 rounded-pill">
+                        ชื่อเล่น : สลิก | อายุ : 21 ปี
+                    </span>
+                </div>
+                <div class="col-md-8 ps-md-4">
+                    <h4 class="fw-bold mb-3">ประวัติส่วนตัว</h4>
+                    <p class="fs-5 lh-base">
+                        สวัสดีครับ ผมชื่อ <strong>ภูวดล คุณวันดี</strong> รหัสนักศึกษา <code>673380473-1</code> 
+                        ปัจจุบันกำลังศึกษาอยู่ที่มหาวิทยาลัยขอนแก่น เป็นคนที่สนใจและชื่นชอบด้านกีฬาฟุตบอลเป็นอย่างมาก
+                    </p>
+                    <p class="fs-5 lh-base mb-0">
+                        ในเวลาว่างผมชอบใช้เวลาพักผ่อน ฟังเพลง และทำกิจกรรมร่วมกับเพื่อน ๆ
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ส่วนที่ 2 : ประวัติการศึกษา -->
+        <section class="card border-0 rounded-4 shadow-sm mb-4 p-4" id="education">
+            <h2 class="border-bottom pb-2 mb-3 text-primary fw-bold">ประวัติการศึกษา (Education)</h2>
+            <p>แสดงประวัติการศึกษาและสถานศึกษาที่เคยศึกษา ตั้งแต่ระดับประถมศึกษาจนถึงระดับปริญญาตรี</p>
+
+            <div class="table-responsive">
+                <table class="table table-bordered table-striped table-hover mt-2 align-middle">
+                    <thead class="table-primary">
+                        <tr>
+                            <th style="width: 35%;">ระดับการศึกษา</th>
+                            <th>สถานศึกษา</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="fw-semibold">ประถมศึกษา</td>
+                            <td>โรงเรียนหมอนทองวิทยา</td>
+                        </tr>
+                        <tr>
+                            <td class="fw-semibold">มัธยมศึกษา</td>
+                            <td>โรงเรียนหมอนทองวิทยา</td>
+                        </tr>
+                        <tr>
+                            <td class="fw-semibold">ปริญญาตรี</td>
+                            <td>มหาวิทยาลัยขอนแก่น วิทยาลัยการคอมพิวเตอร์</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="alert alert-light border rounded-3 mt-3 mb-0">
+                <h5 class="fw-bold mb-1">สถานศึกษาปัจจุบัน</h5>
+                <p class="mb-2">มหาวิทยาลัยขอนแก่น (Khon Kaen University) - วิทยาลัยการคอมพิวเตอร์ (College of Computing) จังหวัดขอนแก่น</p>
+                <a href="https://computing.kku.ac.th/" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary btn-sm rounded-pill px-3">
+                    เยี่ยมชมเว็บไซต์วิทยาลัยการคอมพิวเตอร์ ↗
+                </a>
+            </div>
+        </section>
+
+        <!-- ส่วนที่ 3 : งานอดิเรกและทักษะ -->
+        <section class="card border-0 rounded-4 shadow-sm mb-4 p-4" id="hobby">
+            <div class="row g-4">
+                <div class="col-md-6">
+                    <h2 class="border-bottom pb-2 mb-3 text-primary fw-bold">งานอดิเรก (Hobbies)</h2>
+                    <ul class="list-group list-group-flush rounded-3 border">
+                        <li class="list-group-item">🎵 ฟังเพลง</li>
+                        <li class="list-group-item">🎮 เล่นเกม</li>
+                        <li class="list-group-item">🎬 ดูหนังและซีรีส์</li>
+                        <li class="list-group-item">✈️ ท่องเที่ยว</li>
+                    </ul>
+                </div>
+                <div class="col-md-6">
+                    <h2 class="border-bottom pb-2 mb-3 text-primary fw-bold">ทักษะและความสามารถ (Skills)</h2>
+                    <ol class="list-group list-group-numbered list-group-flush rounded-3 border">
+                        <li class="list-group-item">⚽ ฟุตบอล</li>
+                        <li class="list-group-item">👟 ฟุตซอล</li>
+                        <li class="list-group-item">🏊‍♂️ ว่ายน้ำ</li>
+                    </ol>
+                </div>
+            </div>
+        </section>
+
+        <!-- ส่วนที่ 4 : ผลงาน -->
+        <section class="card border-0 rounded-4 shadow-sm mb-4 p-4" id="projects">
+            <h2 class="border-bottom pb-2 mb-3 text-primary fw-bold">ผลงานของฉัน (My Projects)</h2>
+            <div class="row g-3">
+                <div class="col-md-6">
+                    <div class="card h-100 border-primary rounded-3">
+                        <div class="card-body">
+                            <span class="badge bg-warning text-dark mb-2">🏆 รางวัลชนะเลิศอันดับ 1</span>
+                            <h5 class="card-title fw-bold">ผลงานที่ 1 : การแข่งขันฟุตซอล</h5>
+                            <p class="card-text">ได้รับรางวัลฟุตซอลอันดับที่ 1 ระดับภาคอีสาน ในการแข่งขันกีฬาอีสานย่าโม่เกมส์</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card h-100 border-secondary rounded-3">
+                        <div class="card-body">
+                            <span class="badge bg-secondary mb-2">⚽ ประสบการณ์กีฬา</span>
+                            <h5 class="card-title fw-bold">ผลงานที่ 2 : ประสบการณ์ด้านกีฬา</h5>
+                            <p class="card-text">มีความสนใจและชื่นชอบการเล่นฟุตบอล ได้ฝึกฝนทักษะการเล่นกีฬา การทำงานเป็นทีม และการร่วมกิจกรรมกับผู้อื่น</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ส่วนที่ 5 : แผนที่ Google Maps -->
+        <section class="card border-0 rounded-4 shadow-sm mb-4 p-4" id="map">
+            <h2 class="border-bottom pb-2 mb-3 text-primary fw-bold">ที่อยู่ (Location)</h2>
+            <p>แสดงตำแหน่งที่ตั้งของมหาวิทยาลัยขอนแก่น ด้วย Google Maps</p>
+            <div class="ratio ratio-16x9 rounded-3 overflow-hidden shadow-sm border">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3826.0222641727078!2d102.81944937597724!3d16.474410284265243!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31228a8eb01c96f3%3A0xf6a47b89e419df87!2sKhon%20Kaen%20University!5e0!3m2!1sen!2sth!4v1794813650097!5m2!1sen!2sth"
+                    style="border:0;" title="แผนที่มหาวิทยาลัยขอนแก่น" allowfullscreen loading="lazy">
+                </iframe>
+            </div>
+        </section>
+
+        <!-- ส่วนที่ 6 : ไอดอลของฉัน -->
+        <section class="card border-0 rounded-4 shadow-sm mb-4 p-4" id="idol">
+            <h2 class="border-bottom pb-2 mb-4 text-primary fw-bold">ไอดอลของฉัน (My Idol)</h2>
+            <div class="text-center mb-4">
+                <img src="33.jpg" alt="รูปภาพเต วรากร" class="profile-img mb-2">
+                <h3 class="fw-bold mt-2">เต วรากร</h3>
+            </div>
+            <h5 class="fw-bold mb-3">เหตุผลที่ชื่นชอบ</h5>
+            <div class="lh-lg">
+                <p>เป็นบุคคลที่ทำให้บอล 7 สี และเด็ก ๆ ชื่นชอบจำนวนมาก เด็ก ๆ พร้อมที่จะพูดว่า "อ้ายเต อ้ายเต" นั่นแม่นเสียงเอิ้นจากซุมเด็กน้อยที่เห็นไอดอลของเจ้าย่างกายมา</p>
+                <p>ต่างคนกะต่างดีใจคักที่ได้เห็น อ้ายเต วรากร คนที่น้อง ๆ มักหลายแบบโตเป็น ๆ ได้เห็นส่ำนี้ซุมเด็กน้อยกะพากันดีใจแฮงคักแล้ว</p>
+                <p>ต้องยอมฮับว่า ท้าวเต วรากร เป็นแฮงบันดาลใจให้เด็กน้อยซุมื้อนี้ ได้หันมาเล่นกีฬาและอยากเป็นคือจั่งท้าวเต</p>
+                <p>นั่นล่ะคือเหตุผลว่าคือเป็นหยังคนจั่งฮักท้าวเตหลายคักปานนี้ ย้อนว่าเตบ่เคยจ่มจักคำ เวลาเอฟซีมาขอลายเซ็นหรือขอถ่ายฮูปนำ กะบ่เคยศูนย์ให้จักเม็ด</p>
+                <p>พยายามเฮ็ดหน้าที่ของเจ้าของแบบสุดแฮง ถึงสิเจ็บส่ำได๋กะบ่เคยปากว่าบ่ไหว ยินดีต้อนรับสู่คนที่เข้ามาหา ยิ้มแย้มยกมือไหว้ผู้ที่ใหญ่กั่วเจ้าของเสมอ</p>
+                <p>เด็กน้อยอายุแค่ 17 ปี ผู้ที่ผ่านแฮงกดดันมาสารพัด แต่อีหยังกะเอาซายผู้นี้บ่ลงอีหลี มันบ่แม่นเรื่องง่าย ๆ เลยเด้ ที่สิเฮ็ดให้คนมายอมฮับในโตเตได้หลายปานนี้</p>
+                <p class="fw-bold text-primary mb-0">นี่ล่ะคือสุดยอดนักสู้อีหลีเด้อ</p>
+            </div>
+        </section>
+
+        <!-- ส่วนที่ 7 : ช่องทางการติดต่อ -->
+        <section class="card border-0 rounded-4 shadow-sm mb-4 p-4" id="contact">
+            <h2 class="border-bottom pb-2 mb-3 text-primary fw-bold">ช่องทางการติดต่อ (Contact)</h2>
+            <div class="d-flex flex-wrap gap-2 mt-2">
+                <span class="btn btn-outline-secondary rounded-pill disabled">📧 Email : phuwandon.k@kkumail.com</span>
+                <span class="btn btn-outline-secondary rounded-pill disabled">📞 เบอร์โทร : 0834736048</span>
+                <a href="https://www.facebook.com/best.phuwadon/" target="_blank" rel="noopener noreferrer" class="btn btn-primary rounded-pill px-3">
+                    Facebook : phuwandon khunwandee
+                </a>
+                <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="btn btn-danger rounded-pill px-3">
+                    Instagram : slickpwd
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ส่วนท้ายเว็บไซต์ -->
+    <footer class="bg-dark text-white text-center py-4 mt-5">
+        <div class="container">
+            <p class="mb-1">Copyright © 2026 My Portfolio</p>
+            <p class="mb-0 text-secondary">Created by ภูวดล คุณวันดี 673380473-1</p>
+        </div>
+    </footer>
+
+    <!-- เชื่อมต่อ Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- เชื่อมต่อไลบรารี jQuery และไฟล์ myjQuery.js -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="myjQuery.js"></script>
+
+</body>
+</html>
