@@ -1,228 +1,46 @@
-<!DOCTYPE html>
-<html lang="th">
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="เว็บไซต์แนะนำประวัติส่วนตัวและผลงานของภูวดล คุณวันดี">
-    <title>My Portfolio - ภูวดล คุณวันดี</title>
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="myprofile.html">
+            SLICK PWD
+        </a>
 
-    <!-- เชื่อมต่อ Bootstrap 5 CSS -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-    
-    <!-- เชื่อมต่อไฟล์ CSS ของเรา -->
-    <link rel="stylesheet" href="myBootstrap.css">
-</head>
+        <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
 
-<body>
+        <div class="collapse navbar-collapse justify-content-center"
+            id="navbarNav">
 
-    <!-- ส่วนหัวเว็บไซต์ (Bootstrap Header) -->
-    <header class="bg-primary text-white text-center py-5 shadow-sm">
-        <div class="container">
-            <h1 class="display-4 fw-bold">MY PORTFOLIO</h1>
-            <p class="lead mb-1">ภูวดล คุณวันดี | รหัสนักศึกษา : 673380473-1</p>
-            <p class="mb-2">Lab01 - Create a Web Page | CP373231 - 2569 Web Mapping Application</p>
-            <span id="clock" class="badge bg-dark fs-6 mt-2 px-3 py-2">กำลังโหลดวันและเวลา...</span>
+            <ul class="navbar-nav gap-3">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="lab4-1_673380473-1.html">
+                        LAB 4-1
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="lab4-2_673380473-1.html">
+                        LAB 4-2
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="lab4-3_673380473-1.html">
+                        LAB 4-3
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="myprofile_673380473-1.html">
+                        MY PROFILE
+                    </a>
+                </li>
+
+            </ul>
         </div>
-    </header>
-
-    <!-- แถบเมนูนำทางด้านบน (Bootstrap Sticky Navbar) -->
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow">
-        <div class="container">
-            <a class="navbar-brand fw-bold" href="#">SLICK PWD</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
-                <ul class="navbar-nav gap-2">
-                    <li class="nav-item"><a class="nav-link" href="#about">เกี่ยวกับฉัน</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#education">การศึกษา</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#hobby">งานอดิเรก</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#projects">ผลงาน</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#map">แผนที่</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#idol">ไอดอลของฉัน</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#contact">ติดต่อ</a></li>
-                </ul>
-            </div>
-        </div>
-    </nav>
-
-    <!-- ปุ่มควบคุม JavaScript / jQuery -->
-    <div class="container text-center my-4">
-        <button id="greetingBtn" class="btn btn-success me-2 shadow-sm">👋 ทักทายเจ้าของเว็บไซต์</button>
-        <button id="darkModeBtn" class="btn btn-dark shadow-sm">🌙 Dark Mode</button>
     </div>
-
-    <!-- ปุ่มกลับไปด้านบน -->
-    <button id="backToTop" class="btn btn-primary">↑</button>
-
-    <!-- เนื้อหาหลัก -->
-    <main class="container my-4">
-
-        <!-- ส่วนที่ 1 : เกี่ยวกับฉัน -->
-        <section class="card shadow-sm mb-4 p-4" id="about">
-            <h2 class="border-bottom pb-2 mb-4 text-primary">เกี่ยวกับ ภูวดล คุณวันดี (About Me)</h2>
-            <div class="row align-items-center">
-                <div class="col-md-4 text-center mb-3 mb-md-0">
-                    <img src="11.jpg" alt="รูปภาพของภูวดล คุณวันดี" class="profile-img mb-3">
-                    <h4 class="fw-bold">ภูวดล คุณวันดี</h4>
-                    <span class="badge bg-info text-dark">ชื่อเล่น : สลิก | อายุ : 21 ปี</span>
-                </div>
-                <div class="col-md-8">
-                    <h4>ประวัติส่วนตัว</h4>
-                    <p class="fs-5">สวัสดีครับ ผมชื่อ <strong>ภูวดล คุณวันดี</strong> รหัสนักศึกษา 673380473-1 ปัจจุบันกำลังศึกษาอยู่ที่มหาวิทยาลัยขอนแก่น เป็นคนที่สนใจและชื่นชอบด้านกีฬาฟุตบอลเป็นอย่างมาก</p>
-                    <p class="fs-5">ในเวลาว่างผมชอบใช้เวลาพักผ่อนและทำกิจกรรมร่วมกับเพื่อน ๆ</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- ส่วนที่ 2 : ประวัติการศึกษา -->
-        <section class="card shadow-sm mb-4 p-4" id="education">
-            <h2 class="border-bottom pb-2 mb-3 text-primary">ประวัติการศึกษา (Education)</h2>
-            <p>แสดงประวัติการศึกษาและสถานศึกษาที่เคยศึกษา ตั้งแต่ระดับประถมศึกษาจนถึงระดับปริญญาตรี</p>
-
-            <div class="table-responsive">
-                <table class="table table-bordered table-striped table-hover mt-2">
-                    <thead class="table-primary">
-                        <tr>
-                            <th>ระดับการศึกษา</th>
-                            <th>สถานศึกษา</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <td>ประถมศึกษา</td>
-                            <td>โรงเรียนหมอนทองวิทยา</td>
-                        </tr>
-                        <tr>
-                            <td>มัธยมศึกษา</td>
-                            <td>โรงเรียนหมอนทองวิทยา</td>
-                        </tr>
-                        <tr>
-                            <td>ปริญญาตรี</td>
-                            <td>มหาวิทยาลัยขอนแก่น วิทยาลัยการคอมพิวเตอร์</td>
-                        </tr>
-                    </tbody>
-                </table>
-            </div>
-
-            <div class="alert alert-light border mt-3 mb-0">
-                <h5 class="fw-bold">สถานศึกษาปัจจุบัน</h5>
-                <p class="mb-1">มหาวิทยาลัยขอนแก่น (Khon Kaen University) - วิทยาลัยการคอมพิวเตอร์ (College of Computing) จังหวัดขอนแก่น</p>
-                <a href="https://computing.kku.ac.th/" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary btn-sm mt-2">
-                    เยี่ยมชมเว็บไซต์วิทยาลัยการคอมพิวเตอร์
-                </a>
-            </div>
-        </section>
-
-        <!-- ส่วนที่ 3 : งานอดิเรกและทักษะ -->
-        <section class="card shadow-sm mb-4 p-4" id="hobby">
-            <div class="row">
-                <div class="col-md-6 mb-3 mb-md-0">
-                    <h2 class="border-bottom pb-2 mb-3 text-primary">งานอดิเรก (Hobbies)</h2>
-                    <ul class="list-group">
-                        <li class="list-group-item">🎵 ฟังเพลง</li>
-                        <li class="list-group-item">🎮 เล่นเกม</li>
-                        <li class="list-group-item">🎬 ดูหนังและซีรีส์</li>
-                        <li class="list-group-item">✈️ ท่องเที่ยว</li>
-                    </ul>
-                </div>
-                <div class="col-md-6">
-                    <h2 class="border-bottom pb-2 mb-3 text-primary">ทักษะและความสามารถ (Skills)</h2>
-                    <ol class="list-group list-group-numbered">
-                        <li class="list-group-item">⚽ ฟุตบอล</li>
-                        <li class="list-group-item">👟 ฟุตซอล</li>
-                        <li class="list-group-item">🏊‍♂️ ว่ายน้ำ</li>
-                    </ol>
-                </div>
-            </div>
-        </section>
-
-        <!-- ส่วนที่ 4 : ผลงาน -->
-        <section class="card shadow-sm mb-4 p-4" id="projects">
-            <h2 class="border-bottom pb-2 mb-3 text-primary">ผลงานของฉัน (My Projects)</h2>
-            <div class="row g-3">
-                <div class="col-md-6">
-                    <div class="card h-100 border-primary">
-                        <div class="card-body">
-                            <span class="badge bg-warning text-dark mb-2">🏆 รางวัลชนะเลิศอันดับ 1</span>
-                            <h5 class="card-title fw-bold">ผลงานที่ 1 : การแข่งขันฟุตซอล</h5>
-                            <p class="card-text">ได้รับรางวัลฟุตซอลอันดับที่ 1 ระดับภาคอีสาน ในการแข่งขันกีฬาอีสานย่าโม่เกมส์</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-6">
-                    <div class="card h-100 border-secondary">
-                        <div class="card-body">
-                            <span class="badge bg-secondary mb-2">⚽ ประสบการณ์กีฬา</span>
-                            <h5 class="card-title fw-bold">ผลงานที่ 2 : ประสบการณ์ด้านกีฬา</h5>
-                            <p class="card-text">มีความสนใจและชื่นชอบการเล่นฟุตบอล ได้ฝึกฝนทักษะการเล่นกีฬา การทำงานเป็นทีม และการร่วมกิจกรรมกับผู้อื่น</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- ส่วนที่ 5 : แผนที่ Google Maps -->
-        <section class="card shadow-sm mb-4 p-4" id="map">
-            <h2 class="border-bottom pb-2 mb-3 text-primary">ที่อยู่ (Location)</h2>
-            <p>แสดงตำแหน่งที่ตั้งของมหาวิทยาลัยขอนแก่น ด้วย Google Maps</p>
-            <div class="ratio ratio-16x9 rounded overflow-hidden shadow-sm">
-                <iframe
-                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3826.0222641727078!2d102.81944937597724!3d16.474410284265243!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31228a8eb01c96f3%3A0xf6a47b89e419df87!2sKhon%20Kaen%20University!5e0!3m2!1sen!2sth!4v1794813650097!5m2!1sen!2sth"
-                    style="border:0;" title="แผนที่มหาวิทยาลัยขอนแก่น" allowfullscreen loading="lazy">
-                </iframe>
-            </div>
-        </section>
-
-        <!-- ส่วนที่ 6 : ไอดอลของฉัน -->
-        <section class="card shadow-sm mb-4 p-4" id="idol">
-            <h2 class="border-bottom pb-2 mb-4 text-primary">ไอดอลของฉัน (My Idol)</h2>
-            <div class="text-center mb-4">
-                <img src="33.jpg" alt="รูปภาพเต วรากร" class="profile-img mb-2">
-                <h3 class="fw-bold">เต วรากร</h3>
-            </div>
-            <h5 class="fw-bold mb-3">เหตุผลที่ชื่นชอบ</h5>
-            <p>เป็นบุคคลที่ทำให้บอล 7 สี และเด็ก ๆ ชื่นชอบจำนวนมาก เด็ก ๆ พร้อมที่จะพูดว่า "อ้ายเต อ้ายเต" นั่นแม่นเสียงเอิ้นจากซุมเด็กน้อยที่เห็นไอดอลของเจ้าย่างกายมา</p>
-            <p>ต่างคนกะต่างดีใจคักที่ได้เห็น อ้ายเต วรากร คนที่น้อง ๆ มักหลายแบบโตเป็น ๆ ได้เห็นส่ำนี้ซุมเด็กน้อยกะพากันดีใจแฮงคักแล้ว</p>
-            <p>ต้องยอมฮับว่า ท้าวเต วรากร เป็นแฮงบันดาลใจให้เด็กน้อยซุมื้อนี้ ได้หันมาเล่นกีฬาและอยากเป็นคือจั่งท้าวเต</p>
-            <p>นั่นล่ะคือเหตุผลว่าคือเป็นหยังคนจั่งฮักท้าวเตหลายคักปานนี้ ย้อนว่าเตบ่เคยจ่มจักคำ เวลาเอฟซีมาขอลายเซ็นหรือขอถ่ายฮูปนำ กะบ่เคยศูนย์ให้จักเม็ด</p>
-            <p>พยายามเฮ็ดหน้าที่ของเจ้าของแบบสุดแฮง ถึงสิเจ็บส่ำได๋กะบ่เคยปากว่าบ่ไหว ยินดีต้อนรับสู่คนที่เข้ามาหา ยิ้มแย้มยกมือไหว้ผู้ที่ใหญ่กั่วเจ้าของเสมอ</p>
-            <p>เด็กน้อยอายุแค่ 17 ปี ผู้ที่ผ่านแฮงกดดันมาสารพัด แต่อีหยังกะเอาซายผู้นี้บ่ลงอีหลี มันบ่แม่นเรื่องง่าย ๆ เลยเด้ ที่สิเฮ็ดให้คนมายอมฮับในโตเตได้หลายปานนี้</p>
-            <p class="fw-bold text-primary">นี่ล่ะคือสุดยอดนักสู้อีหลีเด้อ</p>
-        </section>
-
-        <!-- ส่วนที่ 7 : ช่องทางการติดต่อ -->
-        <section class="card shadow-sm mb-4 p-4" id="contact">
-            <h2 class="border-bottom pb-2 mb-3 text-primary">ช่องทางการติดต่อ (Contact)</h2>
-            <div class="d-flex flex-wrap gap-2 mt-2">
-                <span class="btn btn-outline-secondary disabled">📧 Email : phuwandon.k@kkumail.com</span>
-                <span class="btn btn-outline-secondary disabled">📞 เบอร์โทร : 0834736048</span>
-                <a href="https://www.facebook.com/best.phuwadon/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
-                    Facebook : phuwandon khunwandee
-                </a>
-                <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="btn btn-danger">
-                    Instagram : slickpwd
-                </a>
-            </div>
-        </section>
-
-    </main>
-
-    <!-- ส่วนท้ายเว็บไซต์ -->
-    <footer class="bg-dark text-white text-center py-4 mt-5">
-        <div class="container">
-            <p class="mb-1">Copyright © 2026 My Portfolio</p>
-            <p class="mb-0 text-secondary">Created by ภูวดล คุณวันดี 673380473-1</p>
-        </div>
-    </footer>
-
-    <!-- เชื่อมต่อ Bootstrap 5 JS Bundle -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-    
-    <!-- เชื่อมต่อไลบรารี jQuery และไฟล์ myjQuery.js -->
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
-    <script src="myjQuery.js"></script>
-
-</body>
-</html>
+</nav>
