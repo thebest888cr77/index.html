@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab04-2 - jQuery</title>
+
+    <!-- 1. นำเข้าไลบรารี jQuery ผ่าน CDN -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <script>
+        // รอให้หน้าเว็บ (DOM) โหลดเสร็จสมบูรณ์ก่อนเริ่มทำงานโค้ด jQuery
+        $(document).ready(function () {
+
+            // ==========================================
+            // Exercise 1: Increment บวกเพิ่มทีละ 1
+            // ==========================================
+            $("#btnIncrement").click(function () {
+                let currentVal = parseInt($("#incrementText").val()) || 0;
+                $("#incrementText").val(currentVal + 1);
+            });
+
+
+            // ==========================================
+            // Exercise 2: Add numbers บวกตัวเลข 2 จำนวน
+            // ==========================================
+            $("#btnAdd").click(function () {
+                let num1 = parseInt($("#addNumbersForm input[name='num1']").val()) || 0;
+                let num2 = parseInt($("#addNumbersForm input[name='num2']").val()) || 0;
+                let result = num1 + num2;
+
+                $("#addNumbersForm input[name='answer']").val(result);
+            });
+
+
+            // ==========================================
+            // Exercise 3: ตรวจสอบจำนวนเฉพาะ (Prime Number)
+            // ==========================================
+            $("#btnPrime").click(function () {
+                let myInput = parseInt($("#isPrimeForm input[name='number']").val());
+                let $answerBox = $("#isPrimeForm input[name='answer']");
+                let count = 0;
+
+                if (isNaN(myInput) || myInput < 2) {
+                    $answerBox.val("ไม่ใช่จำนวนเฉพาะ");
+                } else {
+                    for (let i = 1; i <= myInput; i++) {
+                        if (myInput % i === 0) {
+                            count++;
+                        }
+                    }
+
+                    if (count === 2) {
+                        $answerBox.val("เป็นจำนวนเฉพาะ");
+                    } else {
+                        $answerBox.val("ไม่ใช่จำนวนเฉพาะ");
+                    }
+                }
+            });
+
+
+            // ==========================================
+            // Exercise 4: เกมทายตัวเลข 0-100
+            // ==========================================
+            let randomNumber = Math.round(Math.random() * 100);
+            let numberOfGuess = 0;
+
+            $("#btnGuess").click(function () {
+                let myGuess = parseInt($("#numberGuessForm input[name='number']").val());
+
+                numberOfGuess++;
+                $("#guessCounter").text(numberOfGuess);
+
+                if (myGuess > randomNumber) {
+                    $("#guessStatus").text("สูงเกิน");
+                } else if (myGuess < randomNumber) {
+                    $("#guessStatus").text("ต่ำเกิน");
+                } else if (myGuess === randomNumber) {
+                    $("#guessStatus").html("<b style='color:red;'>ถูกต้อง!!</b>");
+                }
+            });
+
+
+            // ==========================================
+            // Exercise 5: เปลี่ยนสีพื้นหลังเว็บไซต์
+            // ==========================================
+            // ดักจับเหตุการณ์เมื่อมีการเปลี่ยนตัวเลือก Radio Button ของ backgroundRadio (รองรับสีที่เพิ่มใหม่ทันที)
+            $("input[name='backgroundRadio']").change(function () {
+                let selectedColor = $(this).val();
+                $("body").css("background-color", selectedColor);
+            });
+
+        });
+    </script>
+</head>
+
+<body>
+
+    <h1>Lab04-2_673380473-1</h1>
+
+    <!-- Exercise 1: Increment -->
+    <h3>1. Increment บวกเพิ่มทีละ 1</h3>
+    <input type="button" id="btnIncrement" value="บวก 1" />
+    <input id="incrementText" type="text" value="0" style="width: 10em" />
+
+    <hr>
+
+    <!-- Exercise 2: Add numbers -->
+    <h3>2. Add numbers</h3>
+    <form id="addNumbersForm" onsubmit="return false;">
+        <input type="text" name="num1" size="3" />
+        +
+        <input type="text" name="num2" size="3" />
+        <input type="button" id="btnAdd" value="คำนวณ" />
+        <input type="text" name="answer" />
+    </form>
+
+    <hr>
+
+    <!-- Exercise 3: Prime number -->
+    <h3>3. จำนวนเฉพาะ (Prime number)?</h3>
+    <form id="isPrimeForm" onsubmit="return false;">
+        <input type="text" size="3" name="number" />
+        <input type="button" id="btnPrime" value="จำนวนเฉพาะ?" />
+        <input type="text" size="30" name="answer" />
+    </form>
+
+    <hr>
+
+    <!-- Exercise 4: Guess Number -->
+    <h3>4. ทายตัวเลข 0-100?</h3>
+    <form id="numberGuessForm" onsubmit="return false;">
+        <input type="text" size="3" name="number" value="0" />
+        <input type="button" id="btnGuess" value="เดาเลย" />
+
+        <p>
+            เดาครั้งที่:
+            <span id="guessCounter"></span>
+        </p>
+
+        <p id="guessStatus">status</p>
+    </form>
+
+    <hr>
+
+    <!-- Exercise 5: Choose Background Color -->
+    <h3>5. Choose Background Color</h3>
+    <form id="backgroundForm" onsubmit="return false;">
+        <input type="radio" name="backgroundRadio" id="white" value="white" checked>
+        <label for="white">White</label>
+
+        <input type="radio" name="backgroundRadio" id="teal" value="teal">
+        <label for="teal">Teal</label>
+
+        <input type="radio" name="backgroundRadio" id="grey" value="grey">
+        <label for="grey">Grey</label>
+
+        <!-- สีที่เพิ่มเข้ามาใหม่ -->
+        <input type="radio" name="backgroundRadio" id="lightblue" value="lightblue">
+        <label for="lightblue">Light Blue</label>
+    </form>
+
+</body>
+</html>

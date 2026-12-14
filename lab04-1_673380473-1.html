@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab04-1 - ภูวดล คุณวันดี 673380473-1</title>
+    <!-- 1. นำเข้าไลบรารี jQuery -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+
+<body>
+
+    <div class="container">
+        <h3>ภูวดล คุณวันดี 673380473-1</h3>
+
+        <div id="col1">
+            <p id="domtext">DOM Example</p>
+        </div>
+
+        <div id="col2">
+            <!-- 2. เพิ่มสีให้ครบทั้ง 6 สีตามโจทย์ -->
+            <ul id="colorlist">
+                <li>Red</li>
+                <li>Green</li>
+                <li>Blue</li>
+                <li>Yellow</li>
+                <li>Grey</li>
+                <li>Black</li>
+            </ul>
+
+            <br>
+
+            <ol id="animallist">
+                <li>Dog</li>
+                <li>Cat</li>
+            </ol>
+        </div>
+
+        <!-- 3. ปุ่ม Change! -->
+        <button id="btnChange">Change!</button>
+
+    </div>
+
+    <script>
+        $(document).ready(function () {
+
+            $("#btnChange").click(function () {
+
+                // ข้อ 1: เปลี่ยนประโยค DOM Example เป็น My Lab04 jQuery DOM Example
+                $("#domtext").text("My Lab04 jQuery DOM Example");
+
+                // ข้อ 2: เปลี่ยนสีให้ตรงกับชื่อสีทุกสี
+                $("#colorlist li").each(function () {
+                    let colorName = $(this).text().trim();
+                    $(this).css("color", colorName);
+                });
+
+                // ข้อ 3: เปลี่ยนคำว่า Dog และ Cat ให้เป็นรูปภาพ
+                let $animals = $("#animallist li");
+                $animals.eq(0).html('<img src="im1.jpg" width="100" alt="Dog">');
+                $animals.eq(1).html('<img src="im2.jpg" width="100" alt="Cat">');
+
+                // ข้อ 4: เพิ่มรูปหนูต่อท้ายเข้าไปในลิสต์เรื่อยๆ ทุกครั้งที่กดปุ่ม
+                let $mouse = $("<li>").html('<img src="im3.jpg" width="100" alt="Mouse">');
+                $("#animallist").append($mouse);
+
+            });
+
+        });
+    </script>
+
+</body>
+</html>

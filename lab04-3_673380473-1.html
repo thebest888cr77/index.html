@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <title>lab04-3_673380473-1</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  
+  <!-- ================= START: BOOTSTRAP & JQUERY LIBRARY ================= -->
+  <!-- 1. Bootstrap 3.4.1 CSS -->
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+  <!-- 2. jQuery 3.4.1 (ต้องโหลดก่อน Bootstrap JS) -->
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+  <!-- 3. Bootstrap 3.4.1 JavaScript -->
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+  <!-- ================= END: BOOTSTRAP & JQUERY LIBRARY =================== -->
+</head>
+<body>
+
+<div class="container-fluid">
+  <!-- แถวที่ 1: Header (กว้างเต็ม 12 คอลัมน์ ข้อความกึ่งกลาง) -->
+  <div class="row">
+      <div class="col-sm-12 text-center nav-inverse" style="background-color:darkgrey;">
+          <h1>Lab 4-3 Bootstrap grid exercise</h1>
+          <h3>หัดใช้ class col-x-x ในการจัด Page Layout</h3>
+      </div>
+  </div>
+
+  <!-- แถวที่ 2: Logo and Navigation bar (กว้างเต็ม 12 คอลัมน์ ข้อความชิดซ้าย) -->
+  <div class="row">
+      <div class="col-sm-12 nav-inverse" style="background-color:palevioletred;">
+          Logo and Navigation bar - Home Download About Us Contact Us
+      </div>
+  </div>
+
+  <!-- แถวที่ 3: เนื้อหาหลักแบ่ง 3 คอลัมน์ สัดส่วน 3 - 6 - 3 (รวมได้ 12 คอลัมน์) -->
+  <div class="row">
+    <!-- คอลัมน์ซ้าย: Left-Nav -->
+    <div class="col-sm-3" style="background-color:lavender;">
+        <h3>Left-Nav</h3>
+    </div>
+
+    <!-- คอลัมน์กลาง: Content -->
+    <div class="col-sm-6" style="background-color:skyblue;">
+        Content<br>
+        Content<br>
+        Content<br>
+        Content<br>
+    </div>
+
+    <!-- คอลัมน์ขวา: Right-Nav -->
+    <div class="col-sm-3" style="background-color:lavender;">
+        <h3>Right-Nav</h3>
+    </div>
+  </div>
+
+  <!-- แถวที่ 4: Footer (กว้างเต็ม 12 คอลัมน์ ข้อความกึ่งกลาง) -->
+  <div class="row">
+    <div class="col-sm-12 text-center" style="background-color:palevioletred;">
+        Footer
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
