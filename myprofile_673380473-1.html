@@ -1,0 +1,386 @@
+
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="เว็บไซต์แนะนำประวัติส่วนตัวและผลงานของภูวดล คุณวันดี">
+
+    <title>My Portfolio - ภูวดล คุณวันดี</title>
+
+    <link rel="stylesheet" href="myprofile.css">
+
+    <!-- CSS สำหรับเมนูเลือกหัวข้อ -->
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 10px;
+            padding: 15px;
+        }
+
+        nav a {
+            text-decoration: none;
+            padding: 10px 18px;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            background-color: #333;
+            color: white;
+        }
+
+        section {
+            scroll-margin-top: 20px;
+        }
+
+        .profile-center {
+            text-align: center;
+        }
+
+        .profile-center img {
+            max-width: 200px;
+            height: auto;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ส่วนหัวเว็บไซต์ -->
+    <header>
+        <h1>MY PORTFOLIO</h1>
+        <p>ภูวดล คุณวันดี</p>
+        <p>รหัสนักศึกษา : 673380473-1</p>
+        <p>Lab01 - Create a Web Page</p>
+        <p>CP373231 - 2569 Web Mapping Application</p>
+
+        <!-- แสดงวันและเวลาปัจจุบัน -->
+        <p id="clock">กำลังโหลดวันและเวลา...</p>
+    </header>
+
+    <!-- เมนูเลือกหัวข้อด้านบน -->
+    <nav>
+        <a href="#about">เกี่ยวกับฉัน</a>
+        <a href="#education">การศึกษา</a>
+        <a href="#hobby">งานอดิเรก</a>
+        <a href="#projects">ผลงาน</a>
+        <a href="#map">แผนที่</a>
+        <a href="#idol">ไอดอลของฉัน</a>
+        <a href="#contact">ติดต่อ</a>
+    </nav>
+
+    <!-- ปุ่มควบคุม JavaScript -->
+    <div class="js-controls">
+        <button id="greetingBtn">ทักทายเจ้าของเว็บไซต์</button>
+        <button id="darkModeBtn">🌙 Dark Mode</button>
+    </div>
+
+    <!-- ปุ่มกลับไปด้านบน -->
+    <button id="backToTop">↑</button>
+
+    <!-- เนื้อหาหลัก -->
+    <main class="container">
+
+        <!-- ส่วนที่ 1 : เกี่ยวกับฉัน -->
+        <section class="box" id="about">
+
+            <h2>เกี่ยวกับ ภูวดล คุณวันดี (About Me)</h2>
+
+            <div class="profile-center">
+
+                <img src="11.jpg"
+                     alt="รูปภาพของภูวดล คุณวันดี"
+                     width="200">
+
+                <h3>ชื่อ : ภูวดล คุณวันดี</h3>
+                <p>ชื่อเล่น : สลิก</p>
+                <p>อายุ : 21 ปี</p>
+                <p>รหัสนักศึกษา : 673380473-1</p>
+
+            </div>
+
+            <h3>ประวัติส่วนตัว</h3>
+
+            <p>
+                สวัสดีครับ ผมชื่อ ภูวดล คุณวันดี
+                ปัจจุบันกำลังศึกษาอยู่ที่มหาวิทยาลัยขอนแก่น
+                เป็นคนที่สนใจด้านฟุตบอล
+            </p>
+
+            <p>
+                ในเวลาว่างผมชอบอยู่กับเพื่อน ๆ
+            </p>
+
+        </section>
+
+
+        <!-- ส่วนที่ 2 : ประวัติการศึกษา -->
+        <section class="box" id="education">
+
+            <h2>ประวัติการศึกษา (Education)</h2>
+
+            <p>
+                แสดงประวัติการศึกษาและสถานศึกษาที่เคยศึกษา
+                ตั้งแต่ระดับประถมศึกษาจนถึงระดับปริญญาตรี
+            </p>
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>ระดับการศึกษา</th>
+                        <th>สถานศึกษา</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>ประถมศึกษา</td>
+                        <td>โรงเรียนหมอนทองวิทยา</td>
+                    </tr>
+
+                    <tr>
+                        <td>มัธยมศึกษา</td>
+                        <td>โรงเรียนหมอนทองวิทยา</td>
+                    </tr>
+
+                    <tr>
+                        <td>ปริญญาตรี</td>
+                        <td>
+                            มหาวิทยาลัยขอนแก่น
+                            วิทยาลัยการคอมพิวเตอร์
+                        </td>
+                    </tr>
+                </tbody>
+
+            </table>
+
+            <h3>สถานศึกษาปัจจุบัน</h3>
+
+            <p>มหาวิทยาลัยขอนแก่น (Khon Kaen University)</p>
+
+            <p>วิทยาลัยการคอมพิวเตอร์ (College of Computing)</p>
+
+            <p>จังหวัดขอนแก่น ประเทศไทย</p>
+
+            <p>
+                เว็บไซต์ :
+                <a href="https://computing.kku.ac.th/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    วิทยาลัยการคอมพิวเตอร์ มหาวิทยาลัยขอนแก่น
+                </a>
+            </p>
+
+        </section>
+
+
+        <!-- ส่วนที่ 3 : งานอดิเรกและทักษะ -->
+        <section class="box" id="hobby">
+
+            <h2>งานอดิเรก (Hobbies)</h2>
+
+            <p>
+                กิจกรรมที่ชอบทำในเวลาว่าง
+                เพื่อผ่อนคลายและสร้างความสุขให้กับตนเอง
+            </p>
+
+            <ul>
+                <li>ฟังเพลง</li>
+                <li>เล่นเกม</li>
+                <li>ดูหนังและซีรีส์</li>
+                <li>ท่องเที่ยว</li>
+            </ul>
+
+            <h2>ทักษะและความสามารถ (Skills)</h2>
+
+            <p>
+                ความรู้และทักษะที่สนใจ
+                และต้องการพัฒนาเพิ่มเติม
+            </p>
+
+            <ol>
+                <li>ฟุตบอล</li>
+                <li>ฟุตซอล</li>
+                <li>ว่ายน้ำ</li>
+            </ol>
+
+        </section>
+
+
+        <!-- ส่วนที่ 4 : ผลงาน -->
+        <section class="box" id="projects">
+
+            <h2>ผลงานของฉัน (My Projects)</h2>
+
+            <p>
+                รวบรวมผลงานและประสบการณ์จากการเล่นฟุตบอล
+            </p>
+
+            <h3>ผลงานที่ 1 : การแข่งขันฟุตซอล</h3>
+
+            <p>
+                ได้รับรางวัลฟุตซอลอันดับที่ 1
+                ระดับภาคอีสาน ในการแข่งขันกีฬาอีสานย่าโม่เกมส์
+            </p>
+
+            <p>ประเภทผลงาน : กีฬา (ฟุตซอล)</p>
+
+            <p>รางวัลที่ได้รับ : อันดับที่ 1</p>
+
+            <h3>ผลงานที่ 2 : ประสบการณ์ด้านกีฬา</h3>
+
+            <p>
+                มีความสนใจและชื่นชอบการเล่นฟุตบอล
+                ได้ฝึกฝนทักษะการเล่นกีฬา
+                การทำงานเป็นทีม และการร่วมกิจกรรมกับผู้อื่น
+            </p>
+
+        </section>
+
+
+        <!-- ส่วนที่ 5 : แผนที่ Google Maps -->
+        <section class="box" id="map">
+
+            <h2>ที่อยู่ (Location)</h2>
+
+            <p>
+                แสดงตำแหน่งที่ตั้งของสถานที่
+                ด้วย Google Maps
+            </p>
+
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3826.0222641727078!2d102.81944937597724!3d16.474410284265243!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31228a8eb01c96f3%3A0xf6a47b89e419df87!2sKhon%20Kaen%20University!5e0!3m2!1sen!2sth!4v1794813650097!5m2!1sen!2sth"
+                width="600"
+                height="450"
+                style="border:0;"
+                title="แผนที่มหาวิทยาลัยขอนแก่น"
+                allowfullscreen
+                loading="lazy"
+                referrerpolicy="strict-origin-when-cross-origin">
+            </iframe>
+
+        </section>
+
+
+        <!-- ส่วนที่ 6 : ไอดอลของฉัน -->
+        <section class="box" id="idol">
+
+            <h2>ไอดอลของฉัน (My Idol)</h2>
+
+            <div class="profile-center">
+
+                <img src="33.jpg"
+                     alt="รูปภาพเต วรากร"
+                     width="200">
+
+                <h3>เต วรากร</h3>
+
+            </div>
+
+            <h3>เหตุผลที่ชื่นชอบ</h3>
+
+            <p>
+                เป็นบุคคลที่ทำให้บอล 7 สี และเด็ก ๆ
+                ชื่นชอบจำนวนมาก เด็ก ๆ พร้อมที่จะพูดว่า
+            </p>
+
+            <p>
+                "อ้ายเต อ้ายเต" นั่นแม่นเสียงเอิ้นจากซุมเด็กน้อยที่เห็นไอดอลของเจ้าย่างกายมา
+            </p>
+
+            <p>
+                ต่างคนกะต่างดีใจคักที่ได้เห็น อ้ายเต วรากร
+                คนที่น้อง ๆ มักหลายแบบโตเป็น ๆ
+                ได้เห็นส่ำนี้ซุมเด็กน้อยกะพากันดีใจแฮงคักแล้ว
+            </p>
+
+            <p>
+                ต้องยอมฮับว่า ท้าวเต วรากร
+                เป็นแฮงบันดาลใจให้เด็กน้อยซุมื้อนี้
+                ได้หันมาเล่นกีฬาและอยากเป็นคือจั่งท้าวเต
+            </p>
+
+            <p>
+                นั่นล่ะคือเหตุผลว่าคือเป็นหยังคนจั่งฮักท้าวเตหลายคักปานนี้
+                ย้อนว่าเตบ่เคยจ่มจักคำ
+                เวลาเอฟซีมาขอลายเซ็นหรือขอถ่ายฮูปนำ
+                กะบ่เคยศูนย์ให้จักเม็ด
+            </p>
+
+            <p>
+                พยายามเฮ็ดหน้าที่ของเจ้าของแบบสุดแฮง
+                ถึงสิเจ็บส่ำได๋กะบ่เคยปากว่าบ่ไหว
+                ยินดีต้อนรับสู่คนที่เข้ามาหา
+                ยิ้มแย้มยกมือไหว้ผู้ที่ใหญ่กั่วเจ้าของเสมอ
+            </p>
+
+            <p>
+                เด็กน้อยอายุแค่ 17 ปี ผู้ที่ผ่านแฮงกดดันมาสารพัด
+                แต่อีหยังกะเอาซายผู้นี้บ่ลงอีหลี
+                มันบ่แม่นเรื่องง่าย ๆ
+                เลยเด้ ที่สิเฮ็ดให้คนมายอมฮับในโตเตได้หลายปานนี้
+            </p>
+
+            <p>
+                นี่ล่ะคือสุดยอดนักสู้อีหลีเด้อ
+            </p>
+
+        </section>
+
+
+        <!-- ส่วนที่ 7 : ช่องทางการติดต่อ -->
+        <section class="box" id="contact">
+
+            <h2>ช่องทางการติดต่อ (Contact)</h2>
+
+            <p>
+                Email : phuwandon.k@kkumail.com
+            </p>
+
+            <p>
+                Facebook :
+                <a href="https://www.facebook.com/best.phuwadon/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Facebook phuwandon khunwandee
+                </a>
+            </p>
+
+            <p>
+                Instagram :
+                <a href="https://www.instagram.com/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Instagram slickpwd
+                </a>
+            </p>
+
+            <p>เบอร์โทร: 0834736048</p>
+
+        </section>
+
+    </main>
+
+
+    <!-- ส่วนท้ายเว็บไซต์ -->
+    <footer>
+        <p>Copyright © 2026 My Portfolio</p>
+        <p>Created by ภูวดล คุณวันดี 673380473-1</p>
+    </footer>
+
+    <!-- เชื่อมต่อไฟล์ JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
