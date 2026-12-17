@@ -1,59 +1,150 @@
-/* เลื่อนหน้าจอแบบนุ่มนวล */
+@charset "UTF-8";
+
+/* ========================================================
+   MODERN PORTFOLIO STYLESHEET (ENHANCED UI/UX)
+   ======================================================== */
+
+/* 1. การเลื่อนหน้าจอที่ลื่นไหล */
 html {
     scroll-behavior: smooth;
 }
 
-/* แถบเมนูย่อยสีเทา */
+body {
+    background: linear-gradient(135deg, #f5f7fa 0%, #e4e8f0 100%);
+    min-height: 100vh;
+}
+
+/* 2. แถบเมนูย่อยกระจกแก้วสไตล์โมเดิร์น (Glassmorphism Sub-Nav) */
 .sub-nav {
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
-    gap: 10px;
-    padding: 12px;
-    background-color: #f1f3f5;
+    gap: 12px;
+    padding: 14px 20px;
+    margin: 20px auto;
+    max-width: 960px;
+    background: rgba(255, 255, 255, 0.75);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-radius: 50px;
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+    position: sticky;
+    top: 75px;
+    z-index: 950;
+    transition: all 0.3s ease;
 }
 
+/* ปุ่มลิงก์ในแถบเมนูย่อย */
 .sub-nav a {
     text-decoration: none;
-    padding: 8px 16px;
-    border-radius: 8px;
-    color: #333;
-    font-weight: 500;
-    transition: 0.3s;
+    padding: 8px 20px;
+    border-radius: 30px;
+    color: #495057;
+    font-weight: 600;
+    font-size: 0.95rem;
+    letter-spacing: 0.3px;
+    background: transparent;
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+    position: relative;
 }
 
+/* เอฟเฟกต์เมื่อวางเมาส์เหนือปุ่มเมนู */
 .sub-nav a:hover {
-    background-color: #333;
-    color: white;
+    color: #ffffff;
+    background: linear-gradient(135deg, #0d6efd 0%, #0a58ca 100%);
+    box-shadow: 0 6px 18px rgba(13, 110, 253, 0.35);
+    transform: translateY(-2px);
 }
 
-/* ป้องกัน Navbar บังหัวข้อ */
+/* 3. ป้องกัน Navbar ทับหัวข้อเวลาเลื่อนหน้าจอ */
 section {
-    scroll-margin-top: 80px;
+    scroll-margin-top: 140px;
 }
 
-/* จัดกึ่งกลางรูปและข้อความโปรไฟล์ */
+/* ตกแต่งการ์ดเนื้อหา (Box Cards) ให้มีมิติลอย */
+.box, .card {
+    background: #ffffff;
+    border: 1px solid rgba(0, 0, 0, 0.04) !important;
+    border-radius: 18px !important;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.04);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.box:hover, .card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.08);
+}
+
+/* 4. ส่วนโปรไฟล์รูปภาพแบบพรีเมียม */
 .profile-center {
     text-align: center;
+    position: relative;
+    padding: 20px 0;
 }
 
-.profile-center img {
-    max-width: 200px;
-    height: auto;
-    border-radius: 12px;
-    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+.profile-center img,
+.profile-img {
+    width: 210px !important;
+    height: 210px !important;
+    max-width: 100% !important;
+    object-fit: cover !important;
+    object-position: center top !important;
+    border-radius: 50% !important;
+    border: 6px solid #ffffff !important;
+    box-shadow: 0 12px 28px rgba(13, 110, 253, 0.25), 
+                0 0 0 4px #0d6efd !important;
+    transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
 }
 
-/* ปุ่มเลื่อนกลับขึ้นด้านบน */
+/* เอฟเฟกต์รูปโปรไฟล์ขยายเมื่อวางเมาส์ */
+.profile-center img:hover,
+.profile-img:hover {
+    transform: scale(1.05) rotate(1deg);
+}
+
+/* 5. ปุ่ม Back to Top แบบลอยตัว (Floating Action Button) */
 #backToTop {
     position: fixed;
-    bottom: 20px;
-    right: 20px;
-    padding: 10px 15px;
+    bottom: 30px;
+    right: 30px;
+    width: 50px;
+    height: 50px;
     border-radius: 50%;
     border: none;
-    background-color: #333;
-    color: white;
+    background: linear-gradient(135deg, #0d6efd 0%, #0b5ed7 100%);
+    color: #ffffff;
+    font-size: 22px;
+    font-weight: bold;
     cursor: pointer;
     z-index: 1000;
+    box-shadow: 0 8px 20px rgba(13, 110, 253, 0.4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+#backToTop:hover {
+    background: linear-gradient(135deg, #0a58ca 0%, #084298 100%);
+    transform: translateY(-5px) scale(1.08);
+    box-shadow: 0 12px 26px rgba(13, 110, 253, 0.55);
+}
+
+/* 6. แถบเลื่อนหน้าเว็บ (Custom Scrollbar) เพิ่มความประณีต */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #c1c9d2;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #0d6efd;
 }
