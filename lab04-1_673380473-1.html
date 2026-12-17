@@ -5,7 +5,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Lab04-1 - ภูวดล คุณวันดี 673380473-1</title>
-    <!-- 1. นำเข้าไลบรารี jQuery -->
+
+    <!-- 1. นำเข้าไฟล์ CSS ภายนอก (วางไฟล์ไว้ระดับเดียวกับ index.html) -->
+    <link rel="stylesheet" href="myBootstrap.css">
+    <link rel="stylesheet" href="myprofile.css">
+
+    <!-- 2. นำเข้าไลบรารี jQuery -->
     <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
 </head>
 
@@ -19,7 +24,6 @@
         </div>
 
         <div id="col2">
-            <!-- 2. เพิ่มสีให้ครบทั้ง 6 สีตามโจทย์ -->
             <ul id="colorlist">
                 <li>Red</li>
                 <li>Green</li>
@@ -37,7 +41,6 @@
             </ol>
         </div>
 
-        <!-- 3. ปุ่ม Change! -->
         <button id="btnChange">Change!</button>
 
     </div>
@@ -47,21 +50,21 @@
 
             $("#btnChange").click(function () {
 
-                // ข้อ 1: เปลี่ยนประโยค DOM Example เป็น My Lab04 jQuery DOM Example
+                // ข้อ 1: เปลี่ยนข้อความ
                 $("#domtext").text("My Lab04 jQuery DOM Example");
 
-                // ข้อ 2: เปลี่ยนสีให้ตรงกับชื่อสีทุกสี
+                // ข้อ 2: เปลี่ยนสีข้อความตามชื่อสี
                 $("#colorlist li").each(function () {
                     let colorName = $(this).text().trim();
                     $(this).css("color", colorName);
                 });
 
-                // ข้อ 3: เปลี่ยนคำว่า Dog และ Cat ให้เป็นรูปภาพ
+                // ข้อ 3: แทนที่ข้อความด้วยรูปภาพ
                 let $animals = $("#animallist li");
                 $animals.eq(0).html('<img src="im1.jpg" width="100" alt="Dog">');
                 $animals.eq(1).html('<img src="im2.jpg" width="100" alt="Cat">');
 
-                // ข้อ 4: เพิ่มรูปหนูต่อท้ายเข้าไปในลิสต์เรื่อยๆ ทุกครั้งที่กดปุ่ม
+                // ข้อ 4: เพิ่มรูปภาพต่อท้ายลิสต์
                 let $mouse = $("<li>").html('<img src="im3.jpg" width="100" alt="Mouse">');
                 $("#animallist").append($mouse);
 
